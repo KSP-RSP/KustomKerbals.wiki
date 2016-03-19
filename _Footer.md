@@ -1,0 +1,1 @@
+[Forum thread](http://forum.kerbalspaceprogram.com/index.php?/topic/119127-105-kustom-kerbals-latest-release-bob/)
