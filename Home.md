@@ -1,3 +1,3 @@
-Welcome to the KustomKerbals wiki!
+Welcome to the Kustom Kerbals wiki!
 
-There isn't really anything here at the moment, but expect more to come...Soon(TM)
+Here you will find a complete guide for using Kustom Kerbals.  It's as easy as 1, 2, 3!
